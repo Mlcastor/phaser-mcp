@@ -1,0 +1,5 @@
+# Optional dependencies for embedding generation (Phase 2+).
+# Install when you want to build `embeddings.npy`.
+sentence-transformers>=2,<4
+
+

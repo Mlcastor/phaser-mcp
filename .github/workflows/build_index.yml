@@ -24,7 +24,7 @@ jobs:
 
       - name: Build index artifacts
         run: |
-          python scripts/build_index.py --output-dir data
+          python scripts/build_index.py --output-dir data --no-embeddings
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
@@ -32,5 +32,6 @@ jobs:
           name: phaser-mcp-index
           path: |
             data/docs.json
+            data/chunk_to_embedding_idx.json
 
 

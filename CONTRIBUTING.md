@@ -16,6 +16,12 @@ source .venv/bin/activate
 pip install -r requirements.txt -r requirements-dev.txt
 ```
 
+Optional (only needed to generate `embeddings.npy` during indexing):
+
+```bash
+pip install -r requirements-embeddings.txt
+```
+
 Run tests:
 
 ```bash
