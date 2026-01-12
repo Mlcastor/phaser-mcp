@@ -1,0 +1,5 @@
+pytest>=7,<9
+black>=24,<26
+pylint>=3,<4
+
+

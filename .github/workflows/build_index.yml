@@ -1,0 +1,36 @@
+name: build-index
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * 1" # every Monday 00:00 UTC
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build index artifacts
+        run: |
+          python scripts/build_index.py --output-dir data
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: phaser-mcp-index
+          path: |
+            data/docs.json
+
+
