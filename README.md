@@ -2,12 +2,6 @@
 
 An MCP server that exposes **Phaser 3** official documentation to AI agents via a single searchable tool.
 
-## Status
-
-### Project Paused
-
-This project has beeen paused, due to Phaser's official documentation Terms of Service restrictions.
-Waiting for Phaser's answer to our request to be able to use their documentation.
 
 This repo currently contains **Phase 1 (project scaffolding)**:
 
